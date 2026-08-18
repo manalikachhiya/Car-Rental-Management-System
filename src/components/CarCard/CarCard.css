@@ -1,0 +1,86 @@
+.car-card {
+  overflow: hidden;
+}
+
+.car-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+}
+
+.car-wishlist-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.9);
+  color: #dc3545;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.car-wishlist-btn:hover {
+  transform: scale(1.15);
+}
+
+.car-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.compare-btn {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-text-muted);
+  transition: var(--transition);
+}
+
+.compare-btn.active {
+  background-color: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.btn-outline-dark-custom {
+  background: transparent;
+  border: 1.5px solid var(--color-secondary);
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  padding: 8px 0;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: var(--transition);
+}
+
+.btn-outline-dark-custom:hover {
+  background-color: var(--color-secondary);
+  color: #fff;
+}
+
+[data-theme="dark"] .btn-outline-dark-custom {
+  border-color: var(--color-border);
+}
+
+[data-theme="dark"] .btn-outline-dark-custom:hover {
+  background-color: var(--color-border);
+}
+
+.car-card .btn-primary-custom:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}

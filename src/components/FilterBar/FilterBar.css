@@ -1,0 +1,49 @@
+.de-filter-bar {
+  position: sticky;
+  top: 90px;
+}
+
+.de-reset-btn {
+  background: transparent;
+  border: none;
+  color: var(--color-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.de-filter-group {
+  margin-bottom: 20px;
+}
+
+.de-filter-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--color-text-muted);
+}
+
+.de-filter-group select {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.de-filter-group input[type="range"] {
+  width: 100%;
+  accent-color: var(--color-primary);
+}
+
+.de-checkbox-group label {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.de-checkbox-group input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary);
+}

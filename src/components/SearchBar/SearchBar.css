@@ -1,0 +1,26 @@
+.de-search-bar {
+  position: relative;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  padding: 4px 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.de-search-icon {
+  color: var(--color-text-muted);
+  margin-right: 10px;
+  flex-shrink: 0;
+}
+
+.de-search-bar input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--color-text);
+  padding: 12px 0;
+  width: 100%;
+  font-size: 0.95rem;
+}

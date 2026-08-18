@@ -1,0 +1,58 @@
+.de-history-page {
+  padding-top: 50px;
+  min-height: 70vh;
+}
+
+.de-booking-table {
+  color: var(--color-text);
+}
+
+.de-booking-table thead {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.de-booking-table td,
+.de-booking-table th {
+  border-color: var(--color-border);
+}
+
+.de-icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 6px;
+  transition: var(--transition);
+}
+
+.de-icon-btn:hover {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+.de-icon-btn-danger:hover {
+  background-color: #dc3545;
+}
+
+.de-detail-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.de-detail-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.9rem;
+}
+
+.de-detail-list li:last-child {
+  border-bottom: none;
+}

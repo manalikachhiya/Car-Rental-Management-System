@@ -1,0 +1,19 @@
+.de-about-hero {
+  padding: 100px 0 60px;
+  background: linear-gradient(rgba(13, 20, 33, 0.8), rgba(13, 20, 33, 0.8)),
+    url("https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1600&q=80")
+      center/cover no-repeat;
+}
+
+.de-about-hero h1 {
+  font-weight: 800;
+  font-size: 2.6rem;
+}
+
+.de-team-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto;
+}

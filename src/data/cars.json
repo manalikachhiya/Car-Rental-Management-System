@@ -1,0 +1,522 @@
+[
+  {
+    "id": 1,
+    "name": "Model S",
+    "brand": "Tesla",
+    "model": "Model S Plaid",
+    "category": "Electric",
+    "pricePerDay": 149,
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.9,
+    "availability": true,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1571127236794-81c0bbfe1ce3?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "The Tesla Model S Plaid delivers blistering acceleration, a whisper-quiet cabin, and cutting-edge autopilot technology for the ultimate electric luxury experience.",
+    "features": [
+      "Autopilot",
+      "17-inch Touchscreen",
+      "Premium Sound System",
+      "Glass Roof",
+      "Wireless Charging"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "X5",
+    "brand": "BMW",
+    "model": "X5 xDrive40i",
+    "category": "SUV",
+    "pricePerDay": 120,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 7,
+    "airCondition": true,
+    "rating": 4.7,
+    "availability": true,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "A spacious and powerful SUV combining German engineering with luxury comfort, perfect for family road trips and business travel alike.",
+    "features": [
+      "Panoramic Sunroof",
+      "Leather Seats",
+      "360 Camera",
+      "Adaptive Cruise Control",
+      "Heated Seats"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Civic",
+    "brand": "Honda",
+    "model": "Civic Sport",
+    "category": "Sedan",
+    "pricePerDay": 55,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.4,
+    "availability": true,
+    "year": 2022,
+    "image": "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Reliable, fuel-efficient and fun to drive, the Civic Sport is an excellent choice for daily commutes and weekend getaways.",
+    "features": [
+      "Apple CarPlay",
+      "Backup Camera",
+      "Bluetooth",
+      "Cruise Control"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "911 Carrera",
+    "brand": "Porsche",
+    "model": "911 Carrera S",
+    "category": "Sports",
+    "pricePerDay": 320,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 2,
+    "airCondition": true,
+    "rating": 5.0,
+    "availability": true,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Iconic styling meets breathtaking performance. The Porsche 911 Carrera S is engineered for pure driving thrill on any road.",
+    "features": [
+      "Sport Chrono Package",
+      "Launch Control",
+      "Carbon Fiber Trim",
+      "Bose Sound System"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Model 3",
+    "brand": "Tesla",
+    "model": "Model 3 Long Range",
+    "category": "Electric",
+    "pricePerDay": 110,
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.8,
+    "availability": true,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1536700503339-1e4b06520771?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1536700503339-1e4b06520771?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Efficient, tech-forward and quick, the Model 3 offers an outstanding electric driving range with minimalist luxury.",
+    "features": [
+      "Autopilot",
+      "15-inch Touchscreen",
+      "Over-the-air Updates",
+      "Premium Audio"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Wrangler",
+    "brand": "Jeep",
+    "model": "Wrangler Rubicon",
+    "category": "SUV",
+    "pricePerDay": 95,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.5,
+    "availability": false,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1594502184342-2e12f877aa73?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Built for adventure. The Wrangler Rubicon tackles any terrain while delivering rugged style and open-air freedom.",
+    "features": [
+      "4x4 Drive",
+      "Removable Doors",
+      "Off-road Tires",
+      "Rock Rails"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "A4",
+    "brand": "Audi",
+    "model": "A4 Premium Plus",
+    "category": "Sedan",
+    "pricePerDay": 85,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.6,
+    "availability": true,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Sophisticated design and Quattro all-wheel drive make the A4 a smooth, confident ride in every condition.",
+    "features": [
+      "Virtual Cockpit",
+      "Quattro AWD",
+      "Bang & Olufsen Sound",
+      "Ambient Lighting"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Mustang GT",
+    "brand": "Ford",
+    "model": "Mustang GT Premium",
+    "category": "Sports",
+    "pricePerDay": 180,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "seatCapacity": 4,
+    "airCondition": true,
+    "rating": 4.7,
+    "availability": true,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "A muscle car legend with a thundering V8 engine, the Mustang GT delivers raw American power and head-turning style.",
+    "features": [
+      "V8 Engine",
+      "Launch Control",
+      "Recaro Seats",
+      "B&O Sound System"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "CR-V",
+    "brand": "Honda",
+    "model": "CR-V EX-L",
+    "category": "SUV",
+    "pricePerDay": 75,
+    "fuel": "Hybrid",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.5,
+    "availability": true,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "A practical hybrid SUV offering great fuel economy, generous cargo space, and a comfortable ride for the whole family.",
+    "features": [
+      "Hybrid Engine",
+      "Lane Keep Assist",
+      "Sunroof",
+      "Heated Seats"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Model X",
+    "brand": "Tesla",
+    "model": "Model X Plaid",
+    "category": "Electric",
+    "pricePerDay": 175,
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "seatCapacity": 6,
+    "airCondition": true,
+    "rating": 4.8,
+    "availability": true,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1619317321519-3ac764c3f2f6?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1619317321519-3ac764c3f2f6?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Falcon-wing doors and blistering speed combine with three-row seating in this futuristic all-electric SUV.",
+    "features": [
+      "Falcon-wing Doors",
+      "Autopilot",
+      "3-row Seating",
+      "HEPA Air Filtration"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "3 Series",
+    "brand": "BMW",
+    "model": "330i M Sport",
+    "category": "Sedan",
+    "pricePerDay": 95,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.6,
+    "availability": true,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1523983302122-b3cbc0a3f0aa?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1523983302122-b3cbc0a3f0aa?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Sharp handling and a sporty cabin make the 330i M Sport a driver's favorite in the compact executive class.",
+    "features": [
+      "M Sport Package",
+      "Harman Kardon Audio",
+      "Live Cockpit Pro",
+      "Adaptive Suspension"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Range Rover Sport",
+    "brand": "Land Rover",
+    "model": "Range Rover Sport HSE",
+    "category": "Luxury",
+    "pricePerDay": 250,
+    "fuel": "Diesel",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.9,
+    "availability": true,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1580414057403-c5f451f30e1c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1580414057403-c5f451f30e1c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Effortless off-road capability meets first-class luxury in the Range Rover Sport, a statement of prestige and power.",
+    "features": [
+      "Terrain Response 2",
+      "Meridian Sound System",
+      "Air Suspension",
+      "Massage Seats"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Swift",
+    "brand": "Suzuki",
+    "model": "Swift VXI",
+    "category": "Hatchback",
+    "pricePerDay": 35,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.2,
+    "availability": true,
+    "year": 2022,
+    "image": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Compact, agile and easy to park, the Swift is ideal for zipping through city streets without breaking the bank.",
+    "features": [
+      "Power Steering",
+      "Bluetooth Audio",
+      "Keyless Entry"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Camry",
+    "brand": "Toyota",
+    "model": "Camry XSE",
+    "category": "Sedan",
+    "pricePerDay": 65,
+    "fuel": "Hybrid",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.5,
+    "availability": true,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "A dependable hybrid sedan with a refined ride, excellent mileage, and Toyota's legendary reliability.",
+    "features": [
+      "Toyota Safety Sense",
+      "JBL Audio",
+      "Wireless Charging",
+      "Dual-zone Climate"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Huracan",
+    "brand": "Lamborghini",
+    "model": "Huracan EVO",
+    "category": "Sports",
+    "pricePerDay": 650,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 2,
+    "airCondition": true,
+    "rating": 5.0,
+    "availability": true,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "A supercar icon delivering a screaming V10 soundtrack and jaw-dropping performance for the ultimate joyride.",
+    "features": [
+      "V10 Engine",
+      "Carbon Ceramic Brakes",
+      "Launch Control",
+      "Alcantara Interior"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Explorer",
+    "brand": "Ford",
+    "model": "Explorer Platinum",
+    "category": "SUV",
+    "pricePerDay": 105,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 7,
+    "airCondition": true,
+    "rating": 4.4,
+    "availability": true,
+    "year": 2023,
+    "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Spacious three-row seating and a smooth ride make the Explorer Platinum a top pick for family adventures.",
+    "features": [
+      "3-row Seating",
+      "B&O Unleashed Sound",
+      "Adaptive Steering",
+      "Panoramic Roof"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Model Y",
+    "brand": "Tesla",
+    "model": "Model Y Performance",
+    "category": "Electric",
+    "pricePerDay": 130,
+    "fuel": "Electric",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.7,
+    "availability": false,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1617704548623-340376564e68?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1617704548623-340376564e68?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "A versatile electric crossover with quick acceleration, ample cargo room, and Tesla's signature tech-forward cabin.",
+    "features": [
+      "Dual Motor AWD",
+      "Glass Roof",
+      "Autopilot",
+      "17-inch Screen"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Corolla",
+    "brand": "Toyota",
+    "model": "Corolla LE",
+    "category": "Hatchback",
+    "pricePerDay": 40,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.3,
+    "availability": true,
+    "year": 2022,
+    "image": "https://images.unsplash.com/photo-1623869675184-6f43cfaefa41?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1623869675184-6f43cfaefa41?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "Efficient and easy to drive, the Corolla LE is a smart, budget-friendly choice for everyday errands.",
+    "features": [
+      "Toyota Safety Sense",
+      "Apple CarPlay",
+      "Lane Departure Alert"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "S-Class",
+    "brand": "Mercedes-Benz",
+    "model": "S580 4MATIC",
+    "category": "Luxury",
+    "pricePerDay": 300,
+    "fuel": "Petrol",
+    "transmission": "Automatic",
+    "seatCapacity": 5,
+    "airCondition": true,
+    "rating": 4.9,
+    "availability": true,
+    "year": 2024,
+    "image": "https://images.unsplash.com/photo-1622200294737-08b60d7e0f5c?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1622200294737-08b60d7e0f5c?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "The pinnacle of automotive luxury, the S-Class offers unmatched comfort, silence, and next-generation technology.",
+    "features": [
+      "Massage Seats",
+      "Burmester 4D Sound",
+      "MBUX Hyperscreen",
+      "Air Suspension"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Alto",
+    "brand": "Suzuki",
+    "model": "Alto VXR",
+    "category": "Hatchback",
+    "pricePerDay": 28,
+    "fuel": "Petrol",
+    "transmission": "Manual",
+    "seatCapacity": 4,
+    "airCondition": true,
+    "rating": 4.0,
+    "availability": true,
+    "year": 2021,
+    "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=80"
+    ],
+    "description": "The most economical choice in our fleet, the Alto is perfect for budget-conscious travelers who still want comfort.",
+    "features": [
+      "Power Windows",
+      "AC",
+      "Low Fuel Consumption"
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+.de-hero {
+  min-height: 88vh;
+  background: linear-gradient(rgba(13, 20, 33, 0.75), rgba(13, 20, 33, 0.75)),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80")
+      center/cover no-repeat;
+  color: #fff;
+  position: relative;
+}
+
+.de-hero-badge {
+  background-color: rgba(255, 193, 7, 0.15);
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  padding: 6px 16px;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.de-hero-title {
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.de-hero-title span {
+  color: var(--color-accent);
+}
+
+.de-hero-subtitle {
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 560px;
+  margin-bottom: 32px;
+}
+
+.de-hero-stats h3 {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  margin-bottom: 2px;
+}
+
+.de-hero-stats p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .de-hero-title {
+    font-size: 2.2rem;
+  }
+
+  .de-hero {
+    min-height: 80vh;
+  }
+}
